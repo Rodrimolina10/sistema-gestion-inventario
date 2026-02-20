@@ -15,6 +15,8 @@ for module in list(sys.modules.keys()):
 
 from api import app
 
+import utils.transport
+import utils.session
 def print_banner():
     """Imprime el banner de inicio del servidor"""
     banner = """
